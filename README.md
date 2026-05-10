@@ -2,7 +2,7 @@
 
 🎓 Final-year B.Sc in Computer Science & Engineering  
 🏫 Port City International University (PCIU)  
-📊 CGPA: 3.96 / 4.00  
+📊 CGPA: 3.79 / 4.00  
 
 🤖 Interests:
 - Artificial Intelligence
@@ -36,5 +36,7 @@
 ---
 
 ## 📫 Contact
-- 📧 Email: your-email@gmail.com
-- 💼 LinkedIn: your-link
+- 📧 Email: pallabnandy3@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/
+pallab-nandy-bb39b5227
+
